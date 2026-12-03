@@ -9,7 +9,7 @@
 document.addEventListener("DOMContentLoaded", () => {
 
     // =========================================================================
-    // 1. VENTANA MODAL DE ENVÍOS Y PEDIDOS
+    // VENTANA MODAL DE ENVÍOS Y PEDIDOS
     // =========================================================================
     const orderInfoDialog = document.getElementById("orderInfoDialog");
     const closeOrderInfo = document.getElementById("closeOrderInfo");
@@ -39,10 +39,35 @@ document.addEventListener("DOMContentLoaded", () => {
                 orderInfoDialog.close();
             }
         });
+    
+    // =========================================================================
+    // ABRE Y CIERRA EL MODAL DE COTIZACIÓN CORPORATIVA
+    // =========================================================================
+
+    const corporateDialog = document.getElementById("corporateDialog");
+    const openCorporateDialog = document.getElementById("openCorporateDialog");
+    const closeCorporateDialog = document.getElementById("closeCorporateDialog");
+
+        if (corporateDialog && openCorporateDialog && closeCorporateDialog) {
+            openCorporateDialog.addEventListener("click", () => {
+                corporateDialog.showModal();
+                closeCorporateDialog.focus();
+            });
+
+            closeCorporateDialog.addEventListener("click", () => {
+                corporateDialog.close();
+            });
+
+            corporateDialog.addEventListener("click", event => {
+                if (event.target === corporateDialog) {
+                    corporateDialog.close();
+                }
+            });
+        }
     }
 
     // =========================================================================
-    // 2. MENÚ DE NAVEGACIÓN MÓVIL (HAMBURGUESA)
+    // MENÚ DE NAVEGACIÓN MÓVIL (HAMBURGUESA)
     // =========================================================================
     const menuToggle = document.getElementById("menuToggle");
     const mainNav = document.getElementById("mainNav");
@@ -66,7 +91,7 @@ document.addEventListener("DOMContentLoaded", () => {
     }
 
     // =========================================================================
-    // 3. AÑO DINÁMICO EN EL PIE DE PÁGINA
+    // AÑO DINÁMICO EN EL PIE DE PÁGINA
     // =========================================================================
     const yearElement = document.getElementById("year");
     if (yearElement) {
