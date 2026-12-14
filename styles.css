@@ -1639,3 +1639,58 @@ body {
 .corporate-grid > .corporate-card:first-child .corporate-custom {
     margin-top: 12px;
 }
+
+.daily-ritual {
+    padding-top: 40px;
+    padding-bottom: 70px;
+    scroll-margin-top: 90px;
+}
+
+.daily-ritual-card {
+    position: relative;
+}
+
+.daily-ritual-card .corporate-card-content {
+    min-height: 250px;
+}
+
+.daily-ritual-price {
+    margin-top: auto;
+    color: var(--gold-light);
+    font-family: var(--serif);
+    font-size: 28px;
+    font-weight: 400;
+}
+
+.daily-ritual-cta {
+    margin-top: 16px;
+    gap: 12px;
+    font-size: 11px;
+    text-align: center;
+}
+
+.daily-ritual-card-recommended {
+    border-color: rgba(212, 175, 55, .4);
+}
+
+.daily-ritual-badge {
+    margin: 0 0 12px;
+    padding: 3px 8px;
+    border: 1px solid var(--line);
+    color: var(--gold-light);
+    font-size: 10px;
+    letter-spacing: .1em;
+}
+
+@media (max-width: 767px) {
+    .daily-ritual {
+        padding-top: 30px;
+        padding-bottom: 52px;
+        scroll-margin-top: 76px;
+    }
+
+    .daily-ritual-card .corporate-card-content {
+        min-height: 0;
+    }
+}
+
